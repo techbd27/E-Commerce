@@ -1,2 +1,2 @@
 [tool.vercel]
-entrypoint = "ShoppingKart.wsgi:application"
+entrypoint = "ShoppingKart.asgi:application"
